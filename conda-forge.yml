@@ -2,7 +2,7 @@ conda_build_tool: rattler-build
 conda_install_tool: pixi
 
 bot:
-  inspection: update-grayskull
+  inspection: update
 provider: {linux_aarch64: azure, linux_ppc64le: azure, win: azure}
 conda_forge_output_validation: true
 github:
